@@ -3,6 +3,8 @@
 A Gamut agent that finds open Trackstack demo inboxes for a given genre, logs them to a
 Google Sheet, and submits a track to each one. Runs on a weekly schedule.
 
+**Get the importable agent file:** [v1.0 release](https://github.com/ngardetto/label-discovery-scout/releases/tag/v1.0) — download `Label_Discovery_Scout-template.agent` and import it into your Gamut workspace, no need to clone this repo.
+
 ## What it does
 
 - Searches for Trackstack label inboxes and checks whether they're currently open
