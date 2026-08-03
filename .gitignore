@@ -1,0 +1,13 @@
+# Gamut export artifacts — never commit these
+.env
+.claude/.claude.json
+.claude/backups/
+.claude/projects/**/*.jsonl
+.claude/projects/**/subagents/
+.claude/projects/**/tool-results/
+session-metadata.json
+uploads/
+*.wav
+*.mp3
+*.aiff
+*.flac

@@ -1,0 +1,54 @@
+{
+  "spreadsheet_id": "YOUR_GOOGLE_SHEET_ID",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/YOUR_GOOGLE_SHEET_ID/edit",
+  "sender": {
+    "email": "YOUR_EMAIL@example.com",
+    "instagram_handle": "",
+    "spotify_artist_url": ""
+  },
+  "notify_email": "YOUR_EMAIL@example.com",
+  "seed_labels": [],
+  "discovery_genres": [
+    "House",
+    "Tech House",
+    "Minimal",
+    "Minimal Deep Tech"
+  ],
+  "search_budget_per_run": {
+    "web_searches": 12,
+    "browser_loads": 8
+  },
+  "candidate_recheck_days": 30,
+  "tabs": {
+    "Labels": {
+      "columns": [
+        "Label Name",
+        "Trackstack Link",
+        "Genre/Style",
+        "Date Discovered",
+        "Source (seed/discovered)",
+        "Notes"
+      ]
+    },
+    "Candidates": {
+      "columns": [
+        "Name",
+        "Type (label/artist)",
+        "Related To (seed)",
+        "Trackstack Link",
+        "Status",
+        "Last Checked",
+        "Notes"
+      ]
+    },
+    "Submissions": {
+      "columns": [
+        "Label Name",
+        "Track Submitted (file name)",
+        "Date Submitted",
+        "Status",
+        "Notes"
+      ]
+    }
+  }
+}
